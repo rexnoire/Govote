@@ -1,0 +1,253 @@
+        /* ---------- GLOBAL RESET & DESIGN SYSTEM ---------- */
+ 
+        @import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #0E0E0E;
+            font-family: 'Figtree', sans-serif;
+            font-weight: 400;
+            color: #EAEAEA;
+            line-height: 1.4;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 100%;
+            margin: 0 auto;
+            background-color: #0E0E0E;
+            min-height: 100vh;
+            padding: 20px 20px 40px 20px;
+        }
+
+        @media (min-width: 640px) {
+            .app-container {
+                max-width: 560px;
+                padding: 24px 20px 48px 20px;
+                box-shadow: none;
+            }
+        }
+
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            margin-bottom: 24px;
+            }
+
+        .back-button {
+            background: #1e1e1e;
+            border: none;
+            cursor: pointer;
+            height: 45px;
+            width: 45px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            box-shadow: 0 4px 20px 0px rgba(0, 0, 0, 0.2);
+            position: fixed;
+            top: 24px;
+            left: 20px;
+            z-index: 10;
+        }
+
+        .back-icon {
+            width: 24px;
+            height: 24px;
+            stroke: #EAEAEA;
+            stroke-width: 2;
+            fill: none;
+        }
+
+        .small-label {
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            color: #9A9A9A;
+            margin-bottom: 10px;
+            margin-top: 100px;
+        }
+
+        .main-title {
+            font-size: 28px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            color: #EAEAEA;
+        }
+
+        .title-accent {
+            color: #C9A95C;
+        }
+
+        .description {
+            font-size: 14px;
+            font-weight: 400;
+            color: #9A9A9A;
+            line-height: 1.4;
+            margin-bottom: 24px;
+        }
+
+        .search-section {
+            margin: 20px 0 20px 0;
+        }
+        .search-label {
+            font-size: 13px;
+            color: #9A9A9A;
+            margin-bottom: 8px;
+            display: block;
+            font-weight: 500;
+        }
+        .search-input {
+            width: 100%;
+            background-color: #161616;
+            border: none;
+            border-radius: 40px;
+            padding: 14px 18px;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            color: #EAEAEA;
+            outline: none;
+            transition: 0.15s ease;
+        }
+        .search-input::placeholder {
+            color: #6A6A6A;
+            font-weight: 400;
+            font-size: 14px;
+        }
+        .search-input:focus {
+            outline: 1px solid #C9A95C;
+            background-color: #1c1c1c;
+        }
+
+        .notice-text {
+            background-color: transparent;
+            font-size: 12px;
+            color: #9A9A9A;
+            margin: 16px 0 50px 0;
+            padding: 0;
+            letter-spacing: 0.2px;
+            border-left: 2px solid #C9A95C;
+            padding-left: 10px;
+            font-style: italic;
+        }
+
+        .category-block {
+            margin-bottom: 38px;
+        }
+
+        .image-card {
+            background-color: #161616;
+            border-radius: 20px;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* background: ; */
+            background-size: 105%;
+            /* filter: blur(2px); */
+        }
+        .image-card.master-gouni-image {
+            background-image: url(dave.png);
+        }
+        .image-card.miss-gouni-image {
+            background-image: url(IMG-20260505-WA0020.jpg);
+        }
+
+        .card-placeholder-icon {
+            width: 44px;
+            height: 44px;
+            background-color: #262626;
+            border-radius: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.55;
+        }
+        .card-placeholder-icon span {
+            font-size: 20px;
+            color: #9A9A9A;
+        }
+
+        .title-below {
+            margin-top: 14px;
+            margin-bottom: 6px;
+            display: flex;
+        }
+        .category-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #EAEAEA;
+            letter-spacing: -0.2px;
+        }
+        .accent-highlight {
+            color: #C9A95C;
+        }
+        .description-below {
+            font-size: 13px;
+            color: #9A9A9A;
+            line-height: 1.4;
+            margin-top: 6px;
+        }
+
+        /* Link styled exactly like previous button — but now a real link that navigates */
+        .view-link {
+            display: inline-block;
+            margin-top: 0px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #C9A95C;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px 0;
+            transition: opacity 0.2s ease;
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+        }
+        .view-link:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+        .view-link:active {
+            opacity: 0.6;
+        }
+
+        .footer-note {
+            margin-top: 48px;
+            padding-top: 18px;
+            text-align: center;
+            font-size: 12px;
+            color: #6A6A6A;
+            border-top: 1px solid #262626;
+            letter-spacing: 0.2px;
+        }
+
+        .image-card * {
+            pointer-events: none;
+        }
+        .image-card {
+            pointer-events: none;
+        }
+
+        /* search filter hide class */
+        .category-block.hidden-category {
+            display: none;
+        }
+        .no-results {
+            text-align: center;
+            padding: 32px 16px;
+            background-color: #161616;
+            border-radius: 20px;
+            color: #9A9A9A;
+            font-size: 13px;
+            margin: 20px 0;
+        }
